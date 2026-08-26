@@ -1,3 +1,5 @@
+
+
 # virtualwife-llm-factory
 
 virtualwife-llm-factory
@@ -29,7 +31,7 @@ pip install torch torchvision torchaudio --index-url https://download.pytorch.or
 - 安装项目依赖
 
 ```shell
-pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple some-package
+pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 ```
 
 # tools.py 使用示例
